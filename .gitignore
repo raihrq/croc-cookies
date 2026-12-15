@@ -1,0 +1,33 @@
+# Sistema
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+*~
+
+# Segredos e configurações locais
+.env
+.env.*
+!.env.example
+.claude/settings.local.json
+
+# Dependências e builds (se o projeto ganhar ferramentas)
+node_modules/
+dist/
+build/
+.cache/
+*.log
+npm-debug.log*
+
+# Deploy e testes
+.vercel/
+.netlify/
+.playwright-mcp/
+test-results/
+playwright-report/
